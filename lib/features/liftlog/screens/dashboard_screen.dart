@@ -371,7 +371,7 @@ class _WeeklyChart extends StatelessWidget {
     );
     const labels = ['L', 'M', 'X', 'J', 'V', 'S', 'D'];
     return SizedBox(
-      height: 108,
+      height: 120,
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.end,
         children: List.generate(7, (index) {
